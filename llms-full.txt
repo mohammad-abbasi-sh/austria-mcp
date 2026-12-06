@@ -1,0 +1,3 @@
+# Austria MCP — full catalog
+
+Generated 2026-12-06T06:58:09Z. 0 read-only MCP servers (0 tools) for Austrian web services. Every server runs locally with uvx, no API key, no account.
