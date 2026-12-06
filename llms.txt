@@ -1,0 +1,25 @@
+# Austria MCP
+
+> 0 read-only MCP servers (0 tools) for Austrian web services — news, weather, transport, open data, finance, housing, sports and more. Every server runs locally with uvx, no API key, no account.
+
+## Servers
+
+
+## Data files
+
+- Full catalog JSON: https://mohammad-abbasi-sh.github.io/austria-mcp/catalog.json
+- Search index: https://mohammad-abbasi-sh.github.io/austria-mcp/search.json
+- Full catalog text: https://mohammad-abbasi-sh.github.io/austria-mcp/llms-full.txt
+
+## Install
+
+- Claude Code: `claude mcp add --transport stdio --scope user <name> -- uvx <package>`
+- Any MCP client: add `{"command": "uvx", "args": ["<package>"]}` under `mcpServers` in the client's config.
+- All servers at once: clone https://github.com/mohammad-abbasi-sh/austria-mcp and open it in Claude Code — `.mcp.json` registers every server.
+- Profile builder (pick servers, get a ready config): https://mohammad-abbasi-sh.github.io/austria-mcp/#/en/builder
+
+## Links
+
+- Catalog: https://mohammad-abbasi-sh.github.io/austria-mcp/
+- Ask (find the right server): https://mohammad-abbasi-sh.github.io/austria-mcp/#/ask/
+- GitHub: https://github.com/mohammad-abbasi-sh/austria-mcp
