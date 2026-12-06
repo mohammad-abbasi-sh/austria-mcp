@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101A36">
 <title>Austria MCP — Connect AI to the World</title>
-<meta name="description" content="Austria MCP: the complete reference for unofficial read-only MCP servers for Austrian web services — 0 servers, 0 tools, in English, Deutsch and فارسی.">
+<meta name="description" content="Austria MCP: the complete reference for unofficial read-only MCP servers for Austrian web services — 1 server, 5 tools, in English, Deutsch and فارسی.">
 <link rel="canonical" href="https://mohammad-abbasi-sh.github.io/austria-mcp/">
 <link rel="icon" href="favicon.ico">
 <link rel="alternate" hreflang="fa" href="#/fa/">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="#/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Austria MCP — Connect AI to the World">
-<meta property="og:description" content="Unofficial read-only MCP servers for Austrian web services: football, news, media, weather, transport and open data. 0 servers, 0 tools. English, Deutsch, فارسی.">
+<meta property="og:description" content="Unofficial read-only MCP servers for Austrian web services: football, news, media, weather, transport and open data. 1 server, 5 tools. English, Deutsch, فارسی.">
 <meta property="og:image" content="https://mohammad-abbasi-sh.github.io/austria-mcp/og-image.png">
 <meta name="twitter:image" content="https://mohammad-abbasi-sh.github.io/austria-mcp/og-image.png">
 <meta property="og:locale" content="fa_IR">
@@ -21,12 +21,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Austria MCP — Connect AI to the World">
-<meta name="twitter:description" content="Unofficial read-only MCP servers for Austrian web services. 0 servers, 0 tools. EN / DE / FA.">
+<meta name="twitter:description" content="Unofficial read-only MCP servers for Austrian web services. 1 server, 5 tools. EN / DE / FA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Austria MCP","alternateName":"Austria MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/austria-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for Austrian web services: 0 servers, 0 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/austria-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Austria MCP","alternateName":"Austria MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/austria-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for Austrian web services: 1 server, 5 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/austria-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
 </script>
 <script id="ld-dynamic" type="application/ld+json">{}</script>
 <style>
@@ -655,7 +655,20 @@ footer.site .brand small{color:var(--foot-dim)}
 
 /* ============ VERBATIM DATA (from previous base.html) ============ */
 const SERVERS = [
-
+{ id:"orf-mcp", cat:"news", color:"#1E40AF", letter:"📰", featured:true, added:1,
+  title:"ORF — Austrian news, headlines & full articles",
+  title_de:"ORF — Österreich-Nachrichten, Schlagzeilen & Volltexte",
+  desc:"ORF (orf.at), Austria's national public broadcaster: top stories, science, sport, regional news and FM4/Ö3 via the official RSS feeds — headlines, keyword search and full article text.",
+  desc_fa:"ORF (orf.at)، رسانهٔ عمومی ملی اتریش، با فیدهای رسمی RSS (بدون کلید): تیترهای برتر، اخبار بخش‌ها و استان‌ها، جست‌وجوی کلیدواژه و متن کامل مقاله‌ها.",
+  desc_de:"ORF (orf.at), Österreichs öffentlich-rechtlicher Sender, über offizielle RSS-Feeds (kein Schlüssel): Topmeldungen, Nachrichten nach Ressort und Bundesland, Stichwortsuche und Volltexte.",
+  repo:"https://github.com/mohammad-abbasi-sh/orf-mcp", pypi:"orf-mcp",
+  tools:[
+   {n:"orf_headlines",s:"Latest headlines from one ORF section",sf:"تیترهای تازهٔ ORF از یک بخش",st:"Aktuelle ORF-Schlagzeilen eines Ressorts"},
+   {n:"orf_search_news",s:"Keyword search across current ORF feed items",sf:"جست‌وجوی کلیدواژه در خبرهای جاری ORF",st:"Stichwortsuche in aktuellen ORF-Meldungen"},
+   {n:"orf_get_article",s:"Full text of one ORF article",sf:"متن کامل یک مقالهٔ ORF",st:"Volltext eines ORF-Artikels"},
+   {n:"orf_list_feeds",s:"All 17 public ORF RSS sections with labels and URLs",sf:"فهرست هر ۱۷ بخش RSS عمومی ORF",st:"Verzeichnis aller 17 öffentlichen ORF-RSS-Ressorts"},
+   {n:"orf_health",s:"Check whether ORF is reachable right now",sf:"بررسی در دسترس بودن ORF",st:"Prüft, ob ORF erreichbar ist"}
+  ]}
 ];
 const TOTAL_TOOLS = SERVERS.reduce((a,s)=>a+s.tools.length,0);
 
@@ -704,7 +717,7 @@ function metaHay(){
 
 const CATEGORIES = [
  {id:"sports",icon:"⚽",color:"#15803D",soon:true},
- {id:"news",icon:"📰",color:"#1E40AF",soon:true},
+ {id:"news",icon:"📰",color:"#1E40AF",soon:false},
  {id:"media",icon:"📺",color:"#9F1239",soon:true},
  {id:"weather",icon:"🌤️",color:"#0284C7",soon:true},
  {id:"transport",icon:"🚌",color:"#0369A1",soon:true},
@@ -984,7 +997,7 @@ fa:{
  about_title:"دربارهٔ Austria MCP", about_sub:"یک کاتالوگ مستقل و متن‌باز — مرجع کامل سرورهای MCP آلمان.",
  about_mission_t:"مأموریت ما", about_mission_d:"ساختن مرجع کامل و قابل‌اعتماد برای سرویس‌های وب اتریش: هر سرویس مهم یک سرور MCP فقط‌خواندنی، سه‌زبانه و آزمایش‌شده داشته باشد — بدون ادعای تأییدنشده و بدون دادهٔ ساختگی.",
  about_builder_t:"سازنده", about_builder_d:"محمد عباسی — مدیر سئو و محصول در بن‌باما، و سازندهٔ ابزارهای متن‌باز برای اکوسیستم Claude. این کاتالوگ یک مرجع کامل است، نه مجموعه‌ای از نمونه‌کارها.",
- about_catalog_t:"کاتالوگ", about_catalog_d:"۰ سرور، ۰ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
+ about_catalog_t:"کاتالوگ", about_catalog_d:"۱ سرور، ۵ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
  contact_title:"تماس با ما", contact_sub:"برای سؤال، پیشنهاد یا گزارش مشکل از راه‌های زیر استفاده کن — پیام مستقیم به گیت‌هاب می‌رسد.", contact_gh_issue:"ثبت Issue در گیت‌هاب", contact_gh_profile:"پروفایل گیت‌هاب",
  dash_go:"رفتن به بازارچه",
  fav_title:"علاقه‌مندی‌ها", fav_sub:"سرورها و مهارت‌هایی که ستاره‌دار کرده‌ای — در همین مرورگر ذخیره می‌شوند.",
@@ -1101,7 +1114,7 @@ de:{
  about_title:"Über Austria MCP", about_sub:"Ein unabhängiger Open-Source-Katalog — die vollständige Referenz für Österreich-MCP-Server.",
  about_mission_t:"Unsere Mission", about_mission_d:"Die vollständige, vertrauenswürdige Referenz für österreichische Webdienste zu bauen: Jeder wichtige Dienst bekommt einen Nur-Lesen-, dreisprachigen und getesteten MCP-Server — keine ungeprüften Behauptungen und keine erfundenen Daten.",
  about_builder_t:"Der Erbauer", about_builder_d:"Mohammad Abbasi — SEO- und Produktmanager bei Bonbama und Erbauer von Open-Source-Tools für das Claude-Ökosystem. Dieser Katalog ist eine vollständige Referenz, kein Schaufenster.",
- about_catalog_t:"Der Katalog", about_catalog_d:"0 Server, 0 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
+ about_catalog_t:"Der Katalog", about_catalog_d:"1 Server, 5 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
  contact_title:"Kontakt", contact_sub:"Für Fragen, Vorschläge oder Fehlermeldungen nutze die Links unten — deine Nachricht geht direkt an GitHub.",
  contact_gh_issue:"Issue auf GitHub öffnen", contact_gh_profile:"GitHub-Profil",
  dash_go:"Zum Marktplatz",
@@ -1221,7 +1234,7 @@ en:{
  about_title:"About Austria MCP", about_sub:"An independent, open-source catalog — the complete reference for Austria MCP servers.",
  about_mission_t:"Our mission", about_mission_d:"To build the complete, trustworthy reference for Austrian web services: every major service gets a read-only, trilingual, tested MCP server — no unverified claims and no fabricated data.",
  about_builder_t:"The builder", about_builder_d:"Mohammad Abbasi — SEO and Product Manager at Bonbama, and builder of open-source tools for the Claude ecosystem. This catalog is a complete reference, not a showcase.",
- about_catalog_t:"The catalog", about_catalog_d:"0 servers, 0 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
+ about_catalog_t:"The catalog", about_catalog_d:"1 server, 5 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
  contact_title:"Contact Us", contact_sub:"For questions, suggestions or bug reports, use the links below — your message goes straight to GitHub.", contact_gh_issue:"Open an issue on GitHub", contact_gh_profile:"GitHub profile",
  dash_go:"Go to marketplace",
  fav_title:"Favorites", fav_sub:"Servers and skills you starred — stored in this browser.",

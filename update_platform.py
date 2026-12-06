@@ -36,10 +36,30 @@ BY_ID = {s["name"]: s for s in DATA["servers"]}
 
 # Per-server platform metadata. cat must match a CATEGORIES id in base.html.
 # added = catalog order (1-based). featured: only the flagship server(s).
-SERVER_META = {}
+SERVER_META = {
+    "orf-mcp": {"cat": "news", "color": "#1E40AF", "letter": "📰",
+                "featured": True, "added": 1},
+}
 
 # FA/DE authorship: desc_fa, desc_de, and per-tool (sf, st) keyed by tool name.
-TRANSLATIONS = {}
+TRANSLATIONS = {
+    "orf-mcp": {
+        "desc_fa": "ORF (orf.at)، رسانهٔ عمومی ملی اتریش، با فیدهای رسمی RSS (بدون کلید): تیترهای برتر، اخبار بخش‌ها و استان‌ها، جست‌وجوی کلیدواژه و متن کامل مقاله‌ها.",
+        "desc_de": "ORF (orf.at), Österreichs öffentlich-rechtlicher Sender, über offizielle RSS-Feeds (kein Schlüssel): Topmeldungen, Nachrichten nach Ressort und Bundesland, Stichwortsuche und Volltexte.",
+        "tools": {
+            "orf_headlines": ("تیترهای تازهٔ ORF از یک بخش",
+                              "Aktuelle ORF-Schlagzeilen eines Ressorts"),
+            "orf_search_news": ("جست‌وجوی کلیدواژه در خبرهای جاری ORF",
+                                "Stichwortsuche in aktuellen ORF-Meldungen"),
+            "orf_get_article": ("متن کامل یک مقالهٔ ORF",
+                                "Volltext eines ORF-Artikels"),
+            "orf_list_feeds": ("فهرست هر ۱۷ بخش RSS عمومی ORF",
+                               "Verzeichnis aller 17 öffentlichen ORF-RSS-Ressorts"),
+            "orf_health": ("بررسی در دسترس بودن ORF",
+                           "Prüft, ob ORF erreichbar ist"),
+        },
+    },
+}
 
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 

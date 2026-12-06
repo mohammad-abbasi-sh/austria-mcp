@@ -1,3 +1,10 @@
 {
-  "mcpServers": {}
+  "mcpServers": {
+    "orf": {
+      "command": "uvx",
+      "args": [
+        "orf-mcp"
+      ]
+    }
+  }
 }

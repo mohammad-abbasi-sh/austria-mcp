@@ -1,9 +1,71 @@
 {
   "catalog": "austria-mcp",
-  "generatedAt": "2026-12-06T06:58:09Z",
+  "generatedAt": "2026-12-06T07:43:28Z",
   "count": {
-    "servers": 0,
-    "tools": 0
+    "servers": 1,
+    "tools": 5
   },
-  "servers": []
+  "servers": [
+    {
+      "id": "orf-mcp",
+      "name": "orf-mcp",
+      "summary": "ORF (orf.at), Austria's national public broadcaster: top stories, science, sport, regional news and FM4/Ö3 via the official RSS feeds — headlines, keyword search and full article text.",
+      "summary_fa": "ORF (orf.at)، رسانهٔ عمومی ملی اتریش، با فیدهای رسمی RSS (بدون کلید): تیترهای برتر، اخبار بخش‌ها و استان‌ها، جست‌وجوی کلیدواژه و متن کامل مقاله‌ها.",
+      "summary_de": "ORF (orf.at), Österreichs öffentlich-rechtlicher Sender, über offizielle RSS-Feeds (kein Schlüssel): Topmeldungen, Nachrichten nach Ressort und Bundesland, Stichwortsuche und Volltexte.",
+      "category": "news",
+      "tags": [
+        "news",
+        "read-only",
+        "uvx",
+        "no-api-key"
+      ],
+      "source": "austria-mcp",
+      "featured": true,
+      "added": 1,
+      "health": "verified",
+      "lastChecked": "2026-12-06",
+      "repo": "https://github.com/mohammad-abbasi-sh/orf-mcp",
+      "pypi": "orf-mcp",
+      "url": "https://mohammad-abbasi-sh.github.io/austria-mcp/#/en/tool/orf-mcp",
+      "install": {
+        "transport": "stdio",
+        "command": "uvx",
+        "args": [
+          "orf-mcp"
+        ]
+      },
+      "tools": [
+        {
+          "name": "orf_headlines",
+          "summary": "Latest headlines from one ORF section",
+          "summary_fa": "تیترهای تازهٔ ORF از یک بخش",
+          "summary_de": "Aktuelle ORF-Schlagzeilen eines Ressorts"
+        },
+        {
+          "name": "orf_search_news",
+          "summary": "Keyword search across current ORF feed items",
+          "summary_fa": "جست‌وجوی کلیدواژه در خبرهای جاری ORF",
+          "summary_de": "Stichwortsuche in aktuellen ORF-Meldungen"
+        },
+        {
+          "name": "orf_get_article",
+          "summary": "Full text of one ORF article",
+          "summary_fa": "متن کامل یک مقالهٔ ORF",
+          "summary_de": "Volltext eines ORF-Artikels"
+        },
+        {
+          "name": "orf_list_feeds",
+          "summary": "All 17 public ORF RSS sections with labels and URLs",
+          "summary_fa": "فهرست هر ۱۷ بخش RSS عمومی ORF",
+          "summary_de": "Verzeichnis aller 17 öffentlichen ORF-RSS-Ressorts"
+        },
+        {
+          "name": "orf_health",
+          "summary": "Check whether ORF is reachable right now",
+          "summary_fa": "بررسی در دسترس بودن ORF",
+          "summary_de": "Prüft, ob ORF erreichbar ist"
+        }
+      ]
+    }
+  ]
 }

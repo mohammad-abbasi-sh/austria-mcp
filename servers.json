@@ -1,1 +1,36 @@
-{"catalog":"austria-mcp","description":"Unofficial read-only MCP servers for Austrian web services (EN/DE/FA)","servers":[]}
+{
+  "catalog": "austria-mcp",
+  "description": "Unofficial read-only MCP servers for Austrian web services (EN/DE/FA)",
+  "servers": [
+    {
+      "name": "orf-mcp",
+      "title": "ORF — Austrian news, headlines & full articles",
+      "title_de": "ORF — Österreich-Nachrichten, Schlagzeilen & Volltexte",
+      "description": "ORF (orf.at), Austria's national public broadcaster: top stories, science, sport, regional news and FM4/Ö3 via the official RSS feeds — headlines, keyword search and full article text.",
+      "repository": "https://github.com/mohammad-abbasi-sh/orf-mcp",
+      "pypi": "orf-mcp",
+      "tools": [
+        {
+          "name": "orf_headlines",
+          "summary": "Latest headlines from one ORF section"
+        },
+        {
+          "name": "orf_search_news",
+          "summary": "Keyword search across current ORF feed items"
+        },
+        {
+          "name": "orf_get_article",
+          "summary": "Full text of one ORF article"
+        },
+        {
+          "name": "orf_list_feeds",
+          "summary": "All 17 public ORF RSS sections with labels and URLs"
+        },
+        {
+          "name": "orf_health",
+          "summary": "Check whether ORF is reachable right now"
+        }
+      ]
+    }
+  ]
+}

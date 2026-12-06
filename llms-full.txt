@@ -1,3 +1,19 @@
 # Austria MCP — full catalog
 
-Generated 2026-12-06T06:58:09Z. 0 read-only MCP servers (0 tools) for Austrian web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-06T07:43:28Z. 1 read-only MCP servers (5 tools) for Austrian web services. Every server runs locally with uvx, no API key, no account.
+
+## orf-mcp
+
+ORF (orf.at), Austria's national public broadcaster: top stories, science, sport, regional news and FM4/Ö3 via the official RSS feeds — headlines, keyword search and full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/orf-mcp
+- PyPI: https://pypi.org/project/orf-mcp/
+- Install: `claude mcp add --transport stdio --scope user orf -- uvx orf-mcp`
+- Tools (5):
+
+  - `orf_headlines`: Latest headlines from one ORF section
+  - `orf_search_news`: Keyword search across current ORF feed items
+  - `orf_get_article`: Full text of one ORF article
+  - `orf_list_feeds`: All 17 public ORF RSS sections with labels and URLs
+  - `orf_health`: Check whether ORF is reachable right now
